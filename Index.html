@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivam Kadam | Developer Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --primary:#00d2ff;
+    --secondary:#3a7bd5;
+    --bg-dark:#050a18;
+    --card:rgba(255,255,255,0.05);
+    --border:rgba(255,255,255,0.1);
+    --text:#ffffff;
+    --muted:#a0aec0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    transition:0.4s;
+}
+
+body{
+    background:var(--bg-dark);
+    color:var(--text);
+    display:flex;
+    scroll-behavior:smooth;
+}
+
+/* NAV */
+
+nav{
+    width:100px;
+    height:100vh;
+    background:rgba(0,0,0,0.7);
+    position:fixed;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    z-index:1000;
+}
+
+nav a{
+    color:var(--muted);
+    font-size:1.5rem;
+    margin:25px 0;
+}
+
+nav a:hover{
+    color:var(--primary);
+    transform:scale(1.3);
+}
+
+/* MAIN */
+
+main{
+    margin-left:100px;
+    width:calc(100% - 100px);
+    padding:0 10%;
+}
+
+section{
+    padding:120px 0;
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.hero-img{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    overflow:hidden;
+    border:5px solid var(--primary);
+    margin-bottom:30px;
+    box-shadow:0 0 40px rgba(0,210,255,0.4);
+}
+
+.hero-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+h1{
+    font-size:4rem;
+    background:linear-gradient(to right,#00d2ff,#3a7bd5);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 35px;
+    background:linear-gradient(45deg,var(--primary),var(--secondary));
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+    margin-top:50px;
+}
+
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid var(--border);
+}
+
+.card:hover{
+    border-color:var(--primary);
+    transform:translateY(-10px);
+}
+
+/* SKILLS */
+
+.skill{
+    margin-bottom:20px;
+}
+
+.bar{
+    height:8px;
+    background:rgba(255,255,255,0.1);
+    border-radius:5px;
+    overflow:hidden;
+    margin-top:8px;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    background:linear-gradient(90deg,var(--secondary),var(--primary));
+}
+
+/* CONTACT */
+
+.contact{
+    background:var(--card);
+    padding:60px;
+    border-radius:30px;
+    margin-top:40px;
+}
+
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    background:rgba(0,0,0,0.2);
+    border:1px solid var(--border);
+    color:white;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    padding:50px 0;
+    color:var(--muted);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+    nav{
+        width:100%;
+        height:70px;
+        bottom:0;
+        flex-direction:row;
+    }
+    main{
+        margin-left:0;
+        margin-bottom:70px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home"><i class="fas fa-home"></i></a>
+<a href="#about"><i class="fas fa-user"></i></a>
+<a href="#skills"><i class="fas fa-code"></i></a>
+<a href="#projects"><i class="fas fa-rocket"></i></a>
+<a href="#contact"><i class="fas fa-envelope"></i></a>
+<a href="https://github.com/shivamkadam178-gif" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<div class="hero-img">
+<img src="https://iili.io/qKsqasI.md.jpg" alt="Shivam Kadam">
+</div>
+
+<h1>Creative Developer</h1>
+<p style="margin-top:20px;color:var(--muted);max-width:600px;">
+I build scalable backend systems and modern web interfaces with clean design and optimized performance.
+</p>
+
+<a href="https://github.com/shivamkadam178-gif" target="_blank" class="btn">
+Visit My GitHub
+</a>
+
+<a href="#projects" class="btn" style="margin-left:15px;">
+View Projects
+</a>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 style="font-size:2.5rem;">About Me</h2>
+<p style="margin-top:25px;color:var(--muted);max-width:700px;">
+I am a passionate C++ and Web Developer focused on building efficient systems and beautiful UI experiences. 
+I enjoy solving complex problems using DSA and creating modern responsive designs.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 style="font-size:2.5rem;">Technical Skills</h2>
+
+<div style="margin-top:40px;max-width:600px;">
+
+<div class="skill">
+C++ / OOP
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill">
+Data Structures
+<div class="bar"><span style="width:85%"></span></div>
+</div>
+
+<div class="skill">
+HTML / CSS
+<div class="bar"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill">
+Problem Solving
+<div class="bar"><span style="width:95%"></span></div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2 style="font-size:2.5rem;">Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Library Management</h3>
+<p>File handling based record management system in C++.</p>
+</div>
+
+<div class="card">
+<h3>Clinic Queue System</h3>
+<p>Queue based DSA implementation for patient scheduling.</p>
+</div>
+
+<div class="card">
+<h3>Modern Portfolio</h3>
+<p>Glassmorphism UI with theme switching and responsive design.</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 style="font-size:2.5rem;">Contact Me</h2>
+
+<div class="contact">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button class="btn">Send Message</button>
+</div>
+</section>
+
+<footer>
+© 2026 Shivam Kadam | Developer Portfolio
+</footer>
+
+</main>
+
+</body>
+</html>
